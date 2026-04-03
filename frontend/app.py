@@ -456,7 +456,7 @@ st.markdown("""
 
 # ─── Config ─────────────────────────────────────────────────────────────────────
 
-BACKEND_URL = os.environ.get("NEXUS_AI_BACKEND", "http://localhost:8001")
+BACKEND_URL = os.environ.get("NEXUS_AI_BACKEND", "http://localhost:8000")
 
 
 # ─── Helper Functions ───────────────────────────────────────────────────────────
@@ -746,7 +746,7 @@ if "analysis" in st.session_state:
     </body>
     </html>
     """
-    components.html(kanban_html, height=450, scrolling=True)
+    st.components.v1.html(kanban_html, height=450, scrolling=True)
 
     st.markdown("---")
     st.markdown('<div class="section-header" style="margin-top:2rem;">⚡ LIVE INCIDENT FEED</div>', unsafe_allow_html=True)

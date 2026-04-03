@@ -8,6 +8,7 @@ from fastapi.middleware.cors import CORSMiddleware
 import json
 
 from backend.agent import run_analysis_pipeline
+from backend.chatbot_fixed import router as chatbot_router
 
 app = FastAPI(
     title="Nexus AI",
@@ -15,10 +16,13 @@ app = FastAPI(
     version="1.0.0",
 )
 
+app.include_router(chatbot_router)
+
 app.add_middleware(
     CORSMiddleware,
     allow_origins=["*"],
     allow_methods=["*"],
+    allow_credentials=True,
     allow_headers=["*"],
 )
 

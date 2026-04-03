@@ -16,31 +16,45 @@ from backend.fintech_enrichment import enrich_fintech_metrics
 
 
 def _serialize_incident(incident: dict) -> dict:
-    """Convert pandas types to JSON-serializable primitives."""
+    """Convert pandas types to JSON-serializable primitives and strip NaNs."""
     import pandas as pd
     import numpy as np
+    import math
 
-    def convert(obj):
+    def convert(obj, key=None):
         if isinstance(obj, (pd.Timestamp, pd.DatetimeTZDtype)):
             return obj.isoformat()
         if isinstance(obj, (np.integer,)):
             return int(obj)
-        if isinstance(obj, (np.floating,)):
+        if isinstance(obj, (np.floating, float)):
+            # Explicit check for NaN/Inf
+            if np.isnan(obj) or np.isinf(obj) or math.isnan(obj):
+                if key:
+                    print(f"[DEBUG] Found NaN in key: {key}")
+                return 0.0
             return float(obj)
         if isinstance(obj, np.ndarray):
-            return obj.tolist()
+            return [convert(i) for i in obj.tolist()]
         if isinstance(obj, set):
-            return list(obj)
+            return sorted([convert(i) for i in list(obj)])
+        if obj is None:
+            return None
         return obj
 
-    def walk(d):
+    def walk(d, key=None):
         if isinstance(d, dict):
-            return {k: walk(v) for k, v in d.items()}
+            return {str(k): walk(v, k) for k, v in d.items()}
         if isinstance(d, list):
             return [walk(i) for i in d]
-        return convert(d)
+        return convert(d, key)
 
-    return walk(incident)
+    try:
+        return walk(incident)
+    except Exception as e:
+        print(f"[ERROR] Serialization failed: {e}")
+        # Final emergency fallback: convert everything to string if it fails
+        return {k: str(v) for k, v in incident.items()}
+
 
 
 def run_analysis_pipeline(raw_logs: list[dict]) -> dict:

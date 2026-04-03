@@ -23,8 +23,8 @@
       "DEV_B1"
     ],
     "common_ips": [
-      "10.0.0.55",
-      "10.0.0.56"
+      "10.0.0.56",
+      "10.0.0.55"
     ],
     "avg_hour": 2.0,
     "event_counts": {
@@ -129,408 +129,408 @@
     "avg_amount": 90.29142857142857,
     "std_amount": 134.59493210228624,
     "common_devices": [
-      "DEV_001_3",
       "DEV_001_4",
-      "DEV_001_1"
+      "DEV_001_1",
+      "DEV_001_3"
     ],
     "common_ips": [
-      "198.51.100.14",
+      "212.55.33.11",
+      "172.16.0.5",
       "1.1.1.1",
       "203.0.113.8",
-      "212.55.33.11",
-      "10.0.0.55",
-      "172.16.0.5"
+      "198.51.100.14",
+      "10.0.0.55"
     ],
-    "avg_hour": 4.285714285714285,
+    "avg_hour": 4.285714285714286,
     "event_counts": {
-      "api_call": 18,
-      "wallet_transfer": 18,
-      "login": 9,
-      "failed_login": 9,
-      "payment": 9
+      "api_call": 40,
+      "wallet_transfer": 40,
+      "login": 20,
+      "failed_login": 20,
+      "payment": 20
     },
-    "total_events": 63
+    "total_events": 140
   },
   "USR_002": {
-    "avg_amount": 11797.819999999996,
+    "avg_amount": 11715.787801418437,
     "std_amount": 30859.808821918625,
     "common_devices": [
       "DEV_002_1",
-      "DEV_002_4",
-      "DEV_002_3"
+      "DEV_002_3",
+      "DEV_002_4"
     ],
     "common_ips": [
-      "198.51.100.14",
-      "1.1.1.1",
       "212.55.33.11",
-      "10.10.10.10",
-      "172.16.0.5"
+      "172.16.0.5",
+      "1.1.1.1",
+      "198.51.100.14",
+      "10.10.10.10"
     ],
-    "avg_hour": 3.571428571428571,
+    "avg_hour": 3.5744680851063833,
     "event_counts": {
-      "wallet_transfer": 36,
-      "login": 9,
-      "kyc_update": 9,
-      "payment": 9
+      "wallet_transfer": 81,
+      "login": 20,
+      "kyc_update": 20,
+      "payment": 20
     },
-    "total_events": 63
+    "total_events": 141
   },
   "USR_003": {
-    "avg_amount": 2236.35111111111,
+    "avg_amount": 2224.668453038673,
     "std_amount": 6208.11322764301,
     "common_devices": [
-      "DEV_003_1",
       "DEV_003_4",
-      "DEV_003_2",
-      "DEV_003_3"
+      "DEV_003_1",
+      "DEV_003_3",
+      "DEV_003_2"
     ],
     "common_ips": [
-      "198.51.100.14",
-      "8.8.8.8",
-      "10.0.0.55",
+      "172.16.0.5",
       "192.168.1.10",
+      "198.51.100.14",
       "10.10.10.10",
-      "172.16.0.5"
+      "10.0.0.55",
+      "8.8.8.8"
     ],
-    "avg_hour": 3.888888888888889,
+    "avg_hour": 3.889502762430939,
     "event_counts": {
-      "payment": 54,
-      "api_call": 9,
-      "wallet_transfer": 9,
-      "login": 9
+      "payment": 121,
+      "api_call": 20,
+      "wallet_transfer": 20,
+      "login": 20
     },
-    "total_events": 81
+    "total_events": 181
   },
   "USR_004": {
-    "avg_amount": 1459.4955555555555,
+    "avg_amount": 1451.4320441988955,
     "std_amount": 3742.937367910767,
     "common_devices": [
       "DEV_004_4",
-      "DEV_004_2",
-      "DEV_004_3"
+      "DEV_004_3",
+      "DEV_004_2"
     ],
     "common_ips": [
+      "212.55.33.11",
+      "172.16.0.5",
       "1.1.1.1",
       "203.0.113.8",
-      "212.55.33.11",
-      "8.8.8.8",
-      "10.0.0.55",
       "192.168.1.10",
       "10.10.10.10",
-      "172.16.0.5"
+      "10.0.0.55",
+      "8.8.8.8"
     ],
-    "avg_hour": 3.5555555555555554,
+    "avg_hour": 3.552486187845304,
     "event_counts": {
-      "payment": 36,
-      "login": 18,
-      "wallet_transfer": 18,
-      "kyc_update": 9
+      "payment": 80,
+      "login": 41,
+      "wallet_transfer": 40,
+      "kyc_update": 20
     },
-    "total_events": 81
+    "total_events": 181
   },
   "USR_005": {
     "avg_amount": 2267.674,
     "std_amount": 4652.476894636878,
     "common_devices": [
       "DEV_005_3",
-      "DEV_005_2",
-      "DEV_005_4"
+      "DEV_005_4",
+      "DEV_005_2"
     ],
     "common_ips": [
       "1.1.1.1",
       "203.0.113.8",
-      "10.0.0.55",
-      "10.10.10.10"
+      "10.10.10.10",
+      "10.0.0.55"
     ],
-    "avg_hour": 3.4000000000000004,
+    "avg_hour": 3.3999999999999995,
     "event_counts": {
-      "payment": 36,
-      "login": 9
+      "payment": 80,
+      "login": 20
     },
-    "total_events": 45
+    "total_events": 100
   },
   "USR_006": {
     "avg_amount": 1903.7177777777774,
     "std_amount": 5601.102780535226,
     "common_devices": [
-      "DEV_006_1",
       "DEV_006_2",
+      "DEV_006_1",
       "DEV_006_4"
     ],
     "common_ips": [
-      "198.51.100.14",
+      "172.16.0.5",
       "1.1.1.1",
       "203.0.113.8",
-      "10.0.0.55",
+      "45.33.22.11",
+      "198.51.100.14",
       "10.10.10.10",
-      "172.16.0.5",
-      "45.33.22.11"
+      "10.0.0.55"
     ],
     "avg_hour": 4.0,
     "event_counts": {
-      "payment": 27,
-      "login": 18,
-      "api_call": 18,
-      "wallet_transfer": 9,
-      "failed_login": 9
+      "payment": 60,
+      "login": 40,
+      "api_call": 40,
+      "wallet_transfer": 20,
+      "failed_login": 20
     },
-    "total_events": 81
+    "total_events": 180
   },
   "USR_007": {
-    "avg_amount": 13528.33714285714,
+    "avg_amount": 13528.337142857137,
     "std_amount": 35339.18054846147,
     "common_devices": [
       "DEV_007_1",
       "DEV_007_3",
-      "DEV_007_2",
-      "DEV_007_4"
+      "DEV_007_4",
+      "DEV_007_2"
     ],
     "common_ips": [
+      "172.16.0.5",
       "1.1.1.1",
       "192.168.1.10",
-      "172.16.0.5",
       "45.33.22.11"
     ],
-    "avg_hour": 4.571428571428571,
+    "avg_hour": 4.571428571428572,
     "event_counts": {
-      "payment": 27,
-      "api_call": 18,
-      "wallet_transfer": 9,
-      "login": 9
+      "payment": 60,
+      "api_call": 40,
+      "wallet_transfer": 20,
+      "login": 20
     },
-    "total_events": 63
+    "total_events": 140
   },
   "USR_008": {
-    "avg_amount": 15683.79,
+    "avg_amount": 15896.127071651094,
     "std_amount": 33568.475035597716,
     "common_devices": [
       "DEV_008_1",
-      "DEV_008_4",
       "DEV_008_2",
-      "DEV_008_3"
+      "DEV_008_3",
+      "DEV_008_4"
     ],
     "common_ips": [
-      "198.51.100.14",
-      "203.0.113.8",
-      "8.8.8.8",
-      "10.0.0.55",
       "172.16.0.5",
-      "45.33.22.11"
+      "203.0.113.8",
+      "45.33.22.11",
+      "198.51.100.14",
+      "10.0.0.55",
+      "8.8.8.8"
     ],
-    "avg_hour": 4.0,
+    "avg_hour": 3.9937694704049846,
     "event_counts": {
-      "payment": 63,
-      "wallet_transfer": 27,
-      "login": 27,
-      "api_call": 18,
-      "kyc_update": 9
+      "payment": 140,
+      "wallet_transfer": 61,
+      "login": 60,
+      "api_call": 40,
+      "kyc_update": 20
     },
-    "total_events": 144
+    "total_events": 321
   },
   "USR_009": {
-    "avg_amount": 112.18222222222224,
+    "avg_amount": 111.56243093922654,
     "std_amount": 189.52945303947996,
     "common_devices": [
+      "DEV_009_2",
       "DEV_009_1",
-      "DEV_009_3",
-      "DEV_009_2"
+      "DEV_009_3"
     ],
     "common_ips": [
+      "172.16.0.5",
       "1.1.1.1",
       "203.0.113.8",
-      "8.8.8.8",
+      "45.33.22.11",
       "10.0.0.55",
-      "172.16.0.5",
-      "45.33.22.11"
+      "8.8.8.8"
     ],
-    "avg_hour": 3.888888888888889,
+    "avg_hour": 3.883977900552486,
     "event_counts": {
-      "api_call": 27,
-      "payment": 27,
-      "failed_login": 18,
-      "login": 9
+      "api_call": 60,
+      "payment": 60,
+      "failed_login": 41,
+      "login": 20
     },
-    "total_events": 81
+    "total_events": 181
   },
   "USR_010": {
-    "avg_amount": 12986.206666666667,
+    "avg_amount": 13028.626593406592,
     "std_amount": 21730.015322282332,
     "common_devices": [
       "DEV_010_4",
-      "DEV_010_2",
       "DEV_010_1",
-      "DEV_010_3"
+      "DEV_010_3",
+      "DEV_010_2"
     ],
     "common_ips": [
-      "1.1.1.1",
       "212.55.33.11",
-      "10.0.0.55",
-      "192.168.1.10",
-      "10.10.10.10",
       "172.16.0.5",
-      "45.33.22.11"
+      "1.1.1.1",
+      "192.168.1.10",
+      "45.33.22.11",
+      "10.10.10.10",
+      "10.0.0.55"
     ],
-    "avg_hour": 3.1111111111111107,
+    "avg_hour": 3.115384615384615,
     "event_counts": {
-      "wallet_transfer": 27,
-      "api_call": 18,
-      "login": 18,
-      "payment": 9,
-      "kyc_update": 9
+      "wallet_transfer": 61,
+      "api_call": 40,
+      "login": 41,
+      "payment": 20,
+      "kyc_update": 20
     },
-    "total_events": 81
+    "total_events": 182
   },
   "USR_011": {
-    "avg_amount": 68.20714285714286,
+    "avg_amount": 68.20714285714284,
     "std_amount": 180.45913763825556,
     "common_devices": [
+      "DEV_011_2",
       "DEV_011_1",
       "DEV_011_3",
-      "DEV_011_2",
       "DEV_011_4"
     ],
     "common_ips": [
-      "198.51.100.14",
       "212.55.33.11",
-      "8.8.8.8",
-      "10.10.10.10"
+      "198.51.100.14",
+      "10.10.10.10",
+      "8.8.8.8"
     ],
-    "avg_hour": 3.142857142857143,
+    "avg_hour": 3.1428571428571415,
     "event_counts": {
-      "login": 27,
-      "api_call": 27,
-      "payment": 9
+      "login": 60,
+      "api_call": 60,
+      "payment": 20
     },
-    "total_events": 63
+    "total_events": 140
   },
   "USR_012": {
-    "avg_amount": 122.68249999999999,
+    "avg_amount": 124.14876543209876,
     "std_amount": 141.6976095716979,
     "common_devices": [
-      "DEV_012_4",
       "DEV_012_2",
+      "DEV_012_4",
       "DEV_012_3"
     ],
     "common_ips": [
       "45.33.22.11",
       "212.55.33.11"
     ],
-    "avg_hour": 4.0,
+    "avg_hour": 4.024691358024692,
     "event_counts": {
-      "payment": 18,
-      "kyc_update": 9,
-      "login": 9
+      "payment": 41,
+      "kyc_update": 20,
+      "login": 20
     },
-    "total_events": 36
+    "total_events": 81
   },
   "USR_013": {
-    "avg_amount": 84.62363636363635,
+    "avg_amount": 84.62363636363634,
     "std_amount": 123.789696443018,
     "common_devices": [
-      "DEV_013_2",
       "DEV_013_3",
+      "DEV_013_4",
       "DEV_013_1",
-      "DEV_013_4"
+      "DEV_013_2"
     ],
     "common_ips": [
-      "198.51.100.14",
-      "203.0.113.8",
       "212.55.33.11",
-      "8.8.8.8",
-      "10.0.0.55",
       "172.16.0.5",
-      "45.33.22.11"
+      "203.0.113.8",
+      "45.33.22.11",
+      "198.51.100.14",
+      "10.0.0.55",
+      "8.8.8.8"
     ],
-    "avg_hour": 3.272727272727273,
+    "avg_hour": 3.272727272727272,
     "event_counts": {
-      "payment": 36,
-      "wallet_transfer": 18,
-      "login": 18,
-      "api_call": 9,
-      "kyc_update": 9,
-      "failed_login": 9
+      "payment": 80,
+      "wallet_transfer": 40,
+      "login": 40,
+      "api_call": 20,
+      "kyc_update": 20,
+      "failed_login": 20
     },
-    "total_events": 99
+    "total_events": 220
   },
   "USR_014": {
     "avg_amount": 128.15999999999997,
     "std_amount": 104.08717942186732,
     "common_devices": [
       "DEV_014_1",
+      "DEV_014_4",
       "DEV_014_3",
-      "DEV_014_2",
-      "DEV_014_4"
+      "DEV_014_2"
     ],
     "common_ips": [
-      "198.51.100.14",
       "1.1.1.1",
       "203.0.113.8",
-      "8.8.8.8",
-      "10.10.10.10"
+      "198.51.100.14",
+      "10.10.10.10",
+      "8.8.8.8"
     ],
-    "avg_hour": 3.4999999999999996,
+    "avg_hour": 3.4999999999999982,
     "event_counts": {
-      "payment": 18,
-      "wallet_transfer": 18,
-      "api_call": 18
+      "payment": 40,
+      "wallet_transfer": 40,
+      "api_call": 40
     },
-    "total_events": 54
+    "total_events": 120
   },
   "USR_015": {
     "avg_amount": 12739.729,
     "std_amount": 25513.366925081733,
     "common_devices": [
-      "DEV_015_1",
       "DEV_015_4",
-      "DEV_015_2",
-      "DEV_015_3"
+      "DEV_015_3",
+      "DEV_015_1",
+      "DEV_015_2"
     ],
     "common_ips": [
-      "1.1.1.1",
-      "10.0.0.55",
-      "192.168.1.10",
       "172.16.0.5",
-      "45.33.22.11"
+      "1.1.1.1",
+      "192.168.1.10",
+      "45.33.22.11",
+      "10.0.0.55"
     ],
-    "avg_hour": 3.4999999999999996,
+    "avg_hour": 3.4999999999999982,
     "event_counts": {
-      "payment": 54,
-      "login": 27,
-      "wallet_transfer": 9
+      "payment": 120,
+      "login": 60,
+      "wallet_transfer": 20
     },
-    "total_events": 90
+    "total_events": 200
   },
   "USR_016": {
-    "avg_amount": 4730.229285714287,
+    "avg_amount": 4714.242669039148,
     "std_amount": 13903.449118699598,
     "common_devices": [
       "DEV_016_1",
-      "DEV_016_4",
+      "DEV_016_2",
       "DEV_016_3",
-      "DEV_016_2"
+      "DEV_016_4"
     ],
     "common_ips": [
-      "198.51.100.14",
-      "1.1.1.1",
       "212.55.33.11",
-      "8.8.8.8",
-      "10.0.0.55",
+      "172.16.0.5",
+      "1.1.1.1",
       "192.168.1.10",
+      "198.51.100.14",
       "10.10.10.10",
-      "172.16.0.5"
+      "10.0.0.55",
+      "8.8.8.8"
     ],
-    "avg_hour": 4.285714285714285,
+    "avg_hour": 4.291814946619217,
     "event_counts": {
-      "login": 45,
-      "payment": 36,
-      "wallet_transfer": 27,
-      "failed_login": 9,
-      "api_call": 9
+      "login": 100,
+      "payment": 81,
+      "wallet_transfer": 60,
+      "failed_login": 20,
+      "api_call": 20
     },
-    "total_events": 126
+    "total_events": 281
   },
   "USR_017": {
-    "avg_amount": 12906.822,
+    "avg_amount": 12906.821999999998,
     "std_amount": 28752.883261531708,
     "common_devices": [
       "DEV_017_2",
@@ -538,81 +538,81 @@
       "DEV_017_1"
     ],
     "common_ips": [
-      "198.51.100.14",
-      "203.0.113.8",
       "212.55.33.11",
-      "10.0.0.55",
-      "172.16.0.5"
+      "172.16.0.5",
+      "203.0.113.8",
+      "198.51.100.14",
+      "10.0.0.55"
     ],
-    "avg_hour": 2.4,
+    "avg_hour": 2.4000000000000004,
     "event_counts": {
-      "wallet_transfer": 18,
-      "api_call": 18,
-      "payment": 9
+      "wallet_transfer": 40,
+      "api_call": 40,
+      "payment": 20
     },
-    "total_events": 45
+    "total_events": 100
   },
   "USR_018": {
     "avg_amount": 4060.209230769231,
     "std_amount": 14351.708614483538,
     "common_devices": [
-      "DEV_018_3",
-      "DEV_018_1",
       "DEV_018_4",
+      "DEV_018_1",
+      "DEV_018_3",
       "DEV_018_2"
     ],
     "common_ips": [
-      "198.51.100.14",
       "1.1.1.1",
       "203.0.113.8",
-      "8.8.8.8",
       "192.168.1.10",
+      "45.33.22.11",
+      "198.51.100.14",
       "10.10.10.10",
-      "45.33.22.11"
+      "8.8.8.8"
     ],
     "avg_hour": 4.0,
     "event_counts": {
-      "payment": 45,
-      "kyc_update": 27,
-      "api_call": 18,
-      "wallet_transfer": 18,
-      "login": 9
+      "payment": 100,
+      "kyc_update": 60,
+      "api_call": 40,
+      "wallet_transfer": 40,
+      "login": 20
     },
-    "total_events": 117
+    "total_events": 260
   },
   "USR_019": {
-    "avg_amount": 55.557777777777765,
+    "avg_amount": 55.942817679558026,
     "std_amount": 85.77588891666728,
     "common_devices": [
       "DEV_019_2",
-      "DEV_019_1",
-      "DEV_019_3"
+      "DEV_019_3",
+      "DEV_019_1"
     ],
     "common_ips": [
-      "198.51.100.14",
-      "1.1.1.1",
       "212.55.33.11",
-      "8.8.8.8",
-      "10.0.0.55",
+      "172.16.0.5",
+      "1.1.1.1",
       "192.168.1.10",
-      "172.16.0.5"
+      "198.51.100.14",
+      "10.0.0.55",
+      "8.8.8.8"
     ],
-    "avg_hour": 3.5555555555555554,
+    "avg_hour": 3.56353591160221,
     "event_counts": {
-      "login": 36,
-      "api_call": 18,
-      "payment": 18,
-      "wallet_transfer": 9
+      "login": 80,
+      "api_call": 40,
+      "payment": 41,
+      "wallet_transfer": 20
     },
-    "total_events": 81
+    "total_events": 181
   },
   "USR_020": {
-    "avg_amount": 19024.266,
+    "avg_amount": 18944.77712871287,
     "std_amount": 36702.81245317557,
     "common_devices": [
+      "DEV_020_4",
       "DEV_020_3",
-      "DEV_020_2",
-      "DEV_020_4"
+      "DEV_020_2"
     ],
     "common_ips": [
       "1.1.1.1",
@@ -620,93 +620,93 @@
       "192.168.1.10",
       "45.33.22.11"
     ],
-    "avg_hour": 3.4000000000000004,
+    "avg_hour": 3.396039603960396,
     "event_counts": {
-      "payment": 18,
-      "api_call": 18,
-      "login": 9
+      "payment": 41,
+      "api_call": 40,
+      "login": 20
     },
-    "total_events": 45
+    "total_events": 101
   },
   "USR_021": {
-    "avg_amount": 2787.566666666666,
+    "avg_amount": 2772.165745856353,
     "std_amount": 7916.045232742485,
     "common_devices": [
       "DEV_021_2",
       "DEV_021_3",
-      "DEV_021_1",
-      "DEV_021_4"
+      "DEV_021_4",
+      "DEV_021_1"
     ],
     "common_ips": [
-      "198.51.100.14",
       "1.1.1.1",
-      "8.8.8.8",
-      "10.0.0.55",
       "192.168.1.10",
+      "45.33.22.11",
+      "198.51.100.14",
       "10.10.10.10",
-      "45.33.22.11"
+      "10.0.0.55",
+      "8.8.8.8"
     ],
-    "avg_hour": 3.888888888888889,
+    "avg_hour": 3.8895027624309395,
     "event_counts": {
-      "wallet_transfer": 36,
-      "api_call": 27,
-      "payment": 9,
-      "login": 9
+      "wallet_transfer": 80,
+      "api_call": 61,
+      "payment": 20,
+      "login": 20
     },
-    "total_events": 81
+    "total_events": 181
   },
   "USR_022": {
-    "avg_amount": 11169.626,
+    "avg_amount": 11169.625999999998,
     "std_amount": 27960.56271632052,
     "common_devices": [
-      "DEV_022_3",
-      "DEV_022_1",
       "DEV_022_4",
-      "DEV_022_2"
+      "DEV_022_2",
+      "DEV_022_1",
+      "DEV_022_3"
     ],
     "common_ips": [
-      "198.51.100.14",
-      "203.0.113.8",
       "212.55.33.11",
-      "8.8.8.8",
-      "10.10.10.10",
       "172.16.0.5",
-      "45.33.22.11"
+      "203.0.113.8",
+      "45.33.22.11",
+      "198.51.100.14",
+      "10.10.10.10",
+      "8.8.8.8"
     ],
-    "avg_hour": 3.4000000000000004,
+    "avg_hour": 3.3999999999999995,
     "event_counts": {
-      "api_call": 27,
-      "payment": 27,
-      "wallet_transfer": 27,
-      "failed_login": 9
+      "api_call": 60,
+      "payment": 60,
+      "wallet_transfer": 60,
+      "failed_login": 20
     },
-    "total_events": 90
+    "total_events": 200
   },
   "USR_023": {
-    "avg_amount": 221.51333333333332,
+    "avg_amount": 221.5133333333333,
     "std_amount": 152.34215512019864,
     "common_devices": [
-      "DEV_023_1",
-      "DEV_023_4"
+      "DEV_023_4",
+      "DEV_023_1"
     ],
     "common_ips": [
-      "198.51.100.14",
-      "203.0.113.8",
       "212.55.33.11",
-      "192.168.1.10",
       "172.16.0.5",
-      "45.33.22.11"
+      "203.0.113.8",
+      "192.168.1.10",
+      "45.33.22.11",
+      "198.51.100.14"
     ],
-    "avg_hour": 4.5,
+    "avg_hour": 4.499999999999998,
     "event_counts": {
-      "payment": 36,
-      "wallet_transfer": 9,
-      "api_call": 9
+      "payment": 80,
+      "wallet_transfer": 20,
+      "api_call": 20
     },
-    "total_events": 54
+    "total_events": 120
   },
   "USR_024": {
-    "avg_amount": 200.4766666666667,
+    "avg_amount": 197.19016393442627,
     "std_amount": 226.11487714581423,
     "common_devices": [
       "DEV_024_4",
@@ -715,69 +715,69 @@
       "DEV_024_3"
     ],
     "common_ips": [
-      "198.51.100.14",
+      "172.16.0.5",
       "192.168.1.10",
-      "10.10.10.10",
-      "172.16.0.5"
+      "198.51.100.14",
+      "10.10.10.10"
     ],
-    "avg_hour": 4.333333333333332,
+    "avg_hour": 4.352459016393442,
     "event_counts": {
-      "payment": 18,
-      "login": 18,
-      "api_call": 9,
-      "wallet_transfer": 9
+      "payment": 40,
+      "login": 42,
+      "api_call": 20,
+      "wallet_transfer": 20
     },
-    "total_events": 54
+    "total_events": 122
   },
   "USR_025": {
-    "avg_amount": 9515.80625,
+    "avg_amount": 9398.524814814815,
     "std_amount": 26746.768221024886,
     "common_devices": [
-      "DEV_025_1",
-      "DEV_025_3",
+      "DEV_025_4",
       "DEV_025_2",
-      "DEV_025_4"
+      "DEV_025_3",
+      "DEV_025_1"
     ],
     "common_ips": [
-      "203.0.113.8",
-      "8.8.8.8",
-      "10.10.10.10",
       "172.16.0.5",
-      "45.33.22.11"
+      "203.0.113.8",
+      "45.33.22.11",
+      "10.10.10.10",
+      "8.8.8.8"
     ],
-    "avg_hour": 3.749999999999999,
+    "avg_hour": 3.7469135802469125,
     "event_counts": {
-      "payment": 27,
-      "kyc_update": 18,
-      "login": 18,
-      "api_call": 9
+      "payment": 61,
+      "kyc_update": 41,
+      "login": 40,
+      "api_call": 20
     },
-    "total_events": 72
+    "total_events": 162
   },
   "USR_026": {
-    "avg_amount": 5055.1712499999985,
+    "avg_amount": 5055.171249999999,
     "std_amount": 13861.773455142678,
     "common_devices": [
+      "DEV_026_1",
       "DEV_026_4",
-      "DEV_026_3",
-      "DEV_026_1"
+      "DEV_026_3"
     ],
     "common_ips": [
-      "198.51.100.14",
       "1.1.1.1",
       "203.0.113.8",
+      "198.51.100.14",
       "10.0.0.55"
     ],
-    "avg_hour": 3.4999999999999996,
+    "avg_hour": 3.4999999999999982,
     "event_counts": {
-      "wallet_transfer": 45,
-      "api_call": 18,
-      "payment": 9
+      "wallet_transfer": 100,
+      "api_call": 40,
+      "payment": 20
     },
-    "total_events": 72
+    "total_events": 160
   },
   "USR_027": {
-    "avg_amount": 3459.4757142857147,
+    "avg_amount": 3434.9404255319155,
     "std_amount": 8930.313398277907,
     "common_devices": [
       "DEV_027_1",
@@ -785,78 +785,78 @@
       "DEV_027_4"
     ],
     "common_ips": [
-      "198.51.100.14",
       "212.55.33.11",
-      "8.8.8.8",
+      "172.16.0.5",
       "192.168.1.10",
-      "172.16.0.5"
+      "198.51.100.14",
+      "8.8.8.8"
     ],
-    "avg_hour": 4.285714285714285,
+    "avg_hour": 4.290780141843969,
     "event_counts": {
-      "api_call": 27,
-      "wallet_transfer": 18,
-      "payment": 18
+      "api_call": 61,
+      "wallet_transfer": 40,
+      "payment": 40
     },
-    "total_events": 63
+    "total_events": 141
   },
   "USR_028": {
-    "avg_amount": 10136.874545454542,
+    "avg_amount": 10136.874545454544,
     "std_amount": 23604.539391951865,
     "common_devices": [
       "DEV_028_4",
-      "DEV_028_3",
       "DEV_028_2",
+      "DEV_028_3",
       "DEV_028_1"
     ],
     "common_ips": [
+      "212.55.33.11",
       "1.1.1.1",
       "203.0.113.8",
-      "212.55.33.11",
-      "8.8.8.8",
-      "10.0.0.55",
       "192.168.1.10",
-      "10.10.10.10"
+      "10.10.10.10",
+      "10.0.0.55",
+      "8.8.8.8"
     ],
     "avg_hour": 3.636363636363636,
     "event_counts": {
-      "payment": 36,
-      "login": 18,
-      "wallet_transfer": 18,
-      "kyc_update": 9,
-      "failed_login": 9,
-      "api_call": 9
+      "payment": 80,
+      "login": 40,
+      "wallet_transfer": 40,
+      "kyc_update": 20,
+      "failed_login": 20,
+      "api_call": 20
     },
-    "total_events": 99
+    "total_events": 220
   },
   "USR_029": {
-    "avg_amount": 1061.5214285714283,
+    "avg_amount": 1053.9929078014181,
     "std_amount": 3482.074734252681,
     "common_devices": [
+      "DEV_029_1",
       "DEV_029_2",
       "DEV_029_4",
-      "DEV_029_1",
       "DEV_029_3"
     ],
     "common_ips": [
-      "198.51.100.14",
+      "212.55.33.11",
+      "172.16.0.5",
       "1.1.1.1",
       "203.0.113.8",
-      "212.55.33.11",
-      "8.8.8.8",
-      "10.0.0.55",
+      "45.33.22.11",
+      "198.51.100.14",
       "10.10.10.10",
-      "172.16.0.5",
-      "45.33.22.11"
+      "10.0.0.55",
+      "8.8.8.8"
     ],
-    "avg_hour": 2.928571428571428,
+    "avg_hour": 2.9326241134751783,
     "event_counts": {
-      "wallet_transfer": 45,
-      "payment": 36,
-      "failed_login": 18,
-      "api_call": 9,
-      "kyc_update": 9,
-      "login": 9
+      "wallet_transfer": 100,
+      "payment": 80,
+      "failed_login": 41,
+      "api_call": 21,
+      "kyc_update": 20,
+      "login": 20
     },
-    "total_events": 126
+    "total_events": 282
   }
 }
