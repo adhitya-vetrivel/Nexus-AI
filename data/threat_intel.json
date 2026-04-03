@@ -1,0 +1,14 @@
+{
+  "malicious_ips": [
+    "10.0.0.55",
+    "198.51.100.23",
+    "203.0.113.44"
+  ],
+  "sanctioned_merchants": [
+    "MER_300",
+    "MER_999"
+  ],
+  "compromised_devices": [
+    "DEV_Z99"
+  ]
+}

@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+gunicorn
+pandas
+pyod
+scikit-learn
+streamlit
+python-dateutil
+requests
+python-multipart
+streamlit-agraph
+pydeck
