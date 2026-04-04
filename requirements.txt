@@ -10,3 +10,4 @@ requests
 python-multipart
 streamlit-agraph
 pydeck
+networkx

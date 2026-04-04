@@ -1,6 +1,6 @@
 # 🛡️ Nexus AI — Autonomous Fraud & Incident Response Platform
 
-> **Antigravity Hackathon** — Fully offline AI-powered fraud detection and autonomous incident response for digital payments.
+AI-powered fraud detection and autonomous incident response for digital payments.
 
 ![Python](https://img.shields.io/badge/Python-3.10+-blue)
 ![FastAPI](https://img.shields.io/badge/FastAPI-Backend-green)

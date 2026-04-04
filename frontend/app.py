@@ -456,7 +456,10 @@ st.markdown("""
 
 # ─── Config ─────────────────────────────────────────────────────────────────────
 
-BACKEND_URL = os.environ.get("NEXUS_AI_BACKEND", "http://localhost:8000")
+try:
+    BACKEND_URL = st.secrets.get("NEXUS_AI_BACKEND", os.environ.get("NEXUS_AI_BACKEND", "http://localhost:8000")).rstrip("/")
+except Exception:
+    BACKEND_URL = os.environ.get("NEXUS_AI_BACKEND", "http://localhost:8000").rstrip("/")
 
 
 # ─── Helper Functions ───────────────────────────────────────────────────────────
