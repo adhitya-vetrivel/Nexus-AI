@@ -9,6 +9,7 @@ import json
 
 from backend.agent import run_analysis_pipeline
 from backend.chatbot_fixed import router as chatbot_router
+from backend.playbook_fixed import generate_playbook as generate_ai_playbook
 
 app = FastAPI(
     title="Nexus AI",
@@ -85,7 +86,16 @@ async def chat_incident(incident_id: str, payload: ChatQuery):
         f"Provide a concise, professional, and actionable response based solely on the incident context."
     )
     
-    reply = _call_ollama(prompt)
+    # Leverage the improved fixed generator for high-quality responses
+    # Note: generate_ai_playbook now returns a dict, we need the "content"
+    incident_result = generate_ai_playbook({
+        "fraud_type": payload.query, 
+        "risk_score": 0.5, 
+        "details": payload.context,
+        "incident_id": incident_id
+    })
+    
+    reply = incident_result.get("playbook", {}).get("content", "")
     
     if not reply:
         responses = [
@@ -93,7 +103,7 @@ async def chat_incident(incident_id: str, payload: ChatQuery):
             f"Based on the threat intelligence, the IP is associated with known botnets.",
             f"Playbook recommends immediate isolation of affected wallets."
         ]
-        return {"reply": f"[MOCK AI] {random.choice(responses)} (Ollama unavailable)"}
+        return {"reply": f"[MOCK AI] {random.choice(responses)} (Ollama/Rules unavailable)"}
 
     return {"reply": f"[AI ANALYST] {reply.strip()}"}
 

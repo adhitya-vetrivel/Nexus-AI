@@ -84,7 +84,8 @@ async def chat_message(msg: ChatMessage) -> ChatResponse:
                 "incident_id": msg.incident_id
             }
             
-            response_text = generate_playbook(context)
+            res = generate_playbook(context)
+            response_text = res.get("playbook", {}).get("content", str(res))
             suggestions = [
                 "📄 Export as PDF",
                 "📧 Email to Team",
@@ -231,7 +232,8 @@ async def stream_playbook(
                 "incident_id": incident_id
             }
             
-            playbook = generate_playbook(context)
+            res = generate_playbook(context)
+            playbook = res.get("playbook", {}).get("content", str(res))
             
             # Stream in chunks
             chunk_size = 100
@@ -303,8 +305,8 @@ async def websocket_endpoint(websocket: WebSocket, user_id: str):
             context = msg_data.get('context', {})
             
             if "playbook" in message.lower():
-                from backend.playbook_fixed import generate_playbook
-                playbook = generate_playbook(context)
+                res = generate_playbook(context)
+                playbook = res.get("playbook", {}).get("content", str(res))
                 
                 await websocket.send_json({
                     "type": "response",
@@ -356,7 +358,8 @@ async def investigate_incident(query: InvestigationQuery) -> ChatResponse:
             "details": {"depth": query.depth}
         }
         
-        playbook = generate_playbook(context)
+        res = generate_playbook(context)
+        playbook = res.get("playbook", {}).get("content", str(res))
         
         if query.depth == "comprehensive":
             playbook += """

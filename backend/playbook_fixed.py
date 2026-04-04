@@ -260,10 +260,25 @@ def get_generator() -> PlaybookGenerator:
     return _generator
 
 
-def generate_playbook(context: Dict = None) -> str:
+def generate_playbook(incident: dict = None) -> dict:
     """Main function for playbook generation"""
+    if incident is None:
+        incident = {
+            "fraud_type": "upi_fraud",
+            "risk_score": 0.0,
+            "details": {}
+        }
+    
     generator = get_generator()
-    return generator.generate(context)
+    playbook_content = generator.generate(incident)
+    
+    # Enrich the incident object with the playbook content
+    incident["playbook"] = {
+        "source": "ollama" if generator.ollama_enabled else "rule-based-fallback",
+        "content": playbook_content
+    }
+    
+    return incident
 
 
 # Example usage

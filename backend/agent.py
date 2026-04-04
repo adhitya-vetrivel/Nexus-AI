@@ -11,7 +11,7 @@ from backend.scoring import score_incident
 from backend.classification import classify_incident
 from backend.mitre import map_mitre
 from backend.timeline import build_timeline
-from backend.playbook import generate_playbook
+from backend.playbook_fixed import generate_playbook
 from backend.fintech_enrichment import enrich_fintech_metrics
 
 
